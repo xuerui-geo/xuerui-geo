@@ -4,7 +4,7 @@ I'm studying for an **M.S. in Financial Analytics at San José State University*
 looking for **data analytics, business intelligence and FP&A internships**.
 
 Before graduate school I was a **business analyst at an e-commerce company**. I used SQL, Python and Tableau to find
-high-value customer segments and fix paid-ad targeting: orders grew **50.7% in 3 months** and advertising cost fell **31%**.
+high-value customer segments and fix over-segmented paid-ad audiences: orders grew **50.7% in 3 months** and cost per acquisition (CPA) fell **31%**.
 
 Each project below starts from a business question and ends with a recommendation. The analyses use public data that
 anyone can re-run, and each README explains the data problems I found and how I handled them.
